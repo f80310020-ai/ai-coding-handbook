@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <title>AI Coding Handbook · ACH</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0">
+  <link rel="icon" href="./favicon.ico?v=1" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="./favicon-32.png?v=1">
+  <link rel="icon" type="image/png" sizes="16x16" href="./favicon-16.png?v=1">
+  <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png?v=1">
+  <link rel="stylesheet" href="./lib/vue.css">
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif; }
+    .markdown-section { max-width: 880px; }
+    .markdown-section table { display: table; width: 100%; }
+    .markdown-section pre { background: #f6f8fa; }
+    .markdown-section blockquote p { color: #3f4a5a; }
+    .markdown-section h2 { border-bottom: 1px solid #eaecef; padding-bottom: .3em; }
+    .sidebar-nav li.folder:not(.open) > ul { display: none; }
+    .sidebar-nav > ul > li { margin: 2px 0; }
+    .sidebar-nav li.folder > a { font-weight: 600; }
+
+    .app-name { display: none !important; }
+    .github-corner { display: none !important; }
+    .sidebar-nav { padding-top: 0 !important; }
+    .brand {
+      display: flex; align-items: center; gap: 10px;
+      padding: 0 6px 12px; margin-bottom: 4px;
+      border-bottom: 1px solid #eef1f5;
+    }
+    .brand img { width: 38px; height: 38px; flex: 0 0 38px; border-radius: 9px; }
+    .brand-txt { display: flex; flex-direction: column; gap: 3px; min-width: 0; }
+    .brand-txt strong { font-size: 13px; font-weight: 600; color: #0f172a; line-height: 1.25; letter-spacing: .2px; }
+    .brand-txt small { font-size: 11px; color: #7c8798; line-height: 1.2; }
+
+    .hero { display: flex; align-items: center; gap: 22px; margin: 6px 0 30px; }
+    .hero img { width: 84px; height: 84px; flex: 0 0 84px; border-radius: 18px; }
+    .hero-txt { min-width: 0; }
+    .hero-txt h1 { margin: 0; padding: 0; border: 0; font-size: 2.15rem; line-height: 1.15; letter-spacing: -.4px; }
+    .hero-txt .sub { margin: 8px 0 0; font-size: .95rem; color: #6b7280; }
+    @media (min-width: 768px) { .sidebar-toggle { display: none !important; } }
+    @media (max-width: 600px) {
+      .hero { gap: 14px; }
+      .hero img { width: 58px; height: 58px; flex-basis: 58px; border-radius: 13px; }
+      .hero-txt h1 { font-size: 1.5rem; }
+    }
+  </style>
+</head>
+<body>
+
+<div id="app">正在加载…</div>
+
+<script>
+  var BASE = (function () {
+    var p = location.pathname.replace(/index\.html$/, '').replace(/\/$/, '');
+    return p + '/docs';
+  })();
+
+  window.$docsify = {
+    name: 'AI Coding Handbook',
+    repo: 'https://github.com/f80310020-ai/ai-coding-handbook',
+    basePath: BASE,
+    loadSidebar: true,
+    subMaxLevel: 2,
+    auto2top: true,
+    sidebarDisplayLevel: 1,
+    message: 'ACH · AI 编码实战手册 —— 把"什么叫写对了"也交给 AI',
+
+    search: { placeholder: '搜索', noData: '没有找到相关内容', paths: 'auto', depth: 3 },
+    copyCode: { buttonText: '复制', successText: '已复制' },
+    pagination: { previousText: '上一章', nextText: '下一章', crossChapter: true },
+
+    alias: {
+      '/': '/index.md',
+      '/00-preface/': '/00-preface/index.md',
+      '/01-boundary/': '/01-boundary/index.md',
+      '/02-spec/': '/02-spec/index.md',
+      '/03-context/': '/03-context/index.md',
+      '/04-generate/': '/04-generate/index.md',
+      '/05-review/': '/05-review/index.md',
+      '/06-accept/': '/06-accept/index.md',
+      '/07-loop/': '/07-loop/index.md'
+    }
+  }
+</script>
+
+<script src="./lib/docsify.min.js"></script>
+<script src="./lib/sidebar-collapse.min.js"></script>
+<script src="./lib/search.min.js"></script>
+<script src="./lib/copy-code.min.js"></script>
+<script src="./lib/pagination.min.js"></script>
+
+</body>
+</html>
